@@ -1,16 +1,24 @@
-## Hi there 👋
+# Pedro Barbosa
 
-<!--
-**pedro-pj-barbosa/pedro-pj-barbosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Sites para empresas** — exemplos de sites criados pela minha assessoria.
 
-Here are some ideas to get you started:
+Quem visita este perfil encontra, nos repositórios abaixo, exemplos de sites que desenvolvo para empresas: sites institucionais, lojas virtuais, catálogos e portais de notícias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Exemplos de sites
+
+*Em breve — os primeiros exemplos estão a ser publicados.*
+
+## Quer um site para a sua empresa?
+
+Faço sites em WordPress, com manutenção e suporte:
+
+- Site institucional
+- Loja virtual e catálogo
+- Site que funciona como app
+- Portal de notícias
+
+**Fale comigo:**
+
+- WhatsApp: +55 22 99721-9085
+- E-mail: pedrobarbosacontato19@gmail.com
+- Instagram: @pedrocontato19
